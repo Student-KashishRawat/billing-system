@@ -3,8 +3,8 @@ def bill():
     conn=c.connect(
         host = "localhost",
         user="root",
-        database = "human",
-        password = "Kashish@123"
+        database = "YOUR_DATABASE",
+        password = "YOUR_PASSWORD"
     )
     cursor = conn.cursor()
     id=int(input("enter order id "))
